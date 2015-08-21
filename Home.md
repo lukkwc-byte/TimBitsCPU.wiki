@@ -1,0 +1,1 @@
+This is a classical CPU designed and developed by Kevin Luk, Gabriela Stefanini, Niko Yasui. It was created in logism and is made using only d-flip flops and wires. The objective was to create a fully functional cpu with basics mathematical operations and storage operations into a RAM. The circuits is fully labelled. The OP Codes can be found in the documentation. 
